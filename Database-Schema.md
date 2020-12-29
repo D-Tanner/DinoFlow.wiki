@@ -17,8 +17,6 @@
 | downvotes | integer | not null, (default 0) |
 | answerId | integer | not null, foreign key | 
 
-
-
 # Answers
 |column name | data type | details|
 |-------------|-----------|-------|
@@ -26,5 +24,3 @@
 | content | text | not null, text(20000) |
 | upvotes | integer | not null, default 0 |
 | downvotes | integer | not null, default 0 |
-
-
