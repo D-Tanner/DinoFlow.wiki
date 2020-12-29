@@ -12,6 +12,7 @@
 |column name | data type | details|
 |-------------|-----------|-------|
 | id | integer | not null, primary key | 
+| title | string | not null, string(255) | 
 | content | text | not null, text(5000) |
 | upvotes | integer | not null, (default 0) |
 | downvotes | integer | not null, (default 0) |
