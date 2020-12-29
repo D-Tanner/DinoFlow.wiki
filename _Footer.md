@@ -2,7 +2,7 @@
 * Project is hosted on a live link
 
 # Account creation, guest view, and login features
-* Sign-in, sign-out, and user creation
+* Sign-in, sign-out, and user creation functionality
 * Certain features are restricted from guests (i.e. post questions, post answers)
 
 # Post questions
