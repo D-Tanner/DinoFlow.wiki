@@ -20,19 +20,23 @@ This repo is in dedication to Stack Overflow. We have so much appreciation for t
 
 ***
 
-## Postgres SQL <a name="Database"></a> <img src="https://wiki.postgresql.org/images/thumb/7/71/PostgreSQL_logo.1color_blue.300x300.png/120px-PostgreSQL_logo.1color_blue.300x300.png " alt="drawing" width="25" height="25"/>
+## Postgres SQL <a name="Database"></a> <img src="https://www.quest.com/community/cfs-filesystemfile/__key/communityserver-components-secureimagefileviewer/communityserver-blogs-components-weblogfiles-00-00-00-00-39/Slide2.JPG_2D00_1100x500x2.jpg?_=637219525519183603" alt="postgres" width="70" height="40"/>
 The first paragraph text
 
 ***
 
-### Sub paragraph <a name="Express"></a>
-This is a sub paragraph, formatted in heading 3 style
-***
+### Express.JS <a name="Express"></a> <a name="AJAX"></a> <img src="https://www.brainvire.com/wp/wp-content/uploads/2016/05/express-js-an-ideal-node-js-framework-to-develop-enterprise-web-applications.jpg" alt="express" width="70" height="40">
 
-## Another paragraph <a name="AJAX"></a>
-The second paragraph text
+Something about Express installations and methods and executions.
 
 ***
 
-## Another paragraph <a name="css"></a>
-The second paragraph text
+## Asynchronous JavaScript And XML <a name="AJAX"></a> <img src="https://www.experfy.com/blog/wp-content/uploads/2020/07/images.jpeg" alt="ajax" width="70" height="40">
+
+AJAX nonsense.
+
+
+***
+
+## CSS <a name="css"></a> <img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fpngtree.com%2Ffreepng%2Fcss-file-document-icon_4187768.html&psig=AOvVaw37qodomxp3AT_K_50BQkTf&ust=1609289718461000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODVjcX98e0CFQAAAAAdAAAAABAD" alt="css" width="70" height="40">
+Paragraph about CSS
