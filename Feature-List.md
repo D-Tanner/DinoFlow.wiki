@@ -19,6 +19,7 @@
 ***Bonus Features***
 
 * Bonus: Question Categories
+* Bonus: Views for questions
 * Bonus: Delete or edit questions and answers
 * Bonus: Code Snippets in Answers
 
