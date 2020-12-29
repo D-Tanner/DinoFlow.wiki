@@ -1,1 +1,30 @@
 # Users
+| column name | data type | details |
+|-------------|------------|--------|
+| id | integer | not null, primary key |
+| username | string | not null, indexed, unique |
+| email | string | not null, indexed, unique |
+| hashedPassword | string | not null |
+| createdAt | datetime | not null |
+| updated | datetime | not null|
+
+# Questions
+|column name | data type | details|
+|-------------|-----------|-------|
+| id | integer | not null, primary key | 
+| content | text | not null, text(5000) |
+| upvotes | integer | not null, (default 0) |
+| downvotes | integer | not null, (default 0) |
+| answerId | integer | not null, foreign key | 
+
+
+
+# Answers
+|column name | data type | details|
+|-------------|-----------|-------|
+| id | integer | not null, primary key | 
+| content | text | not null, text(20000) |
+| upvotes | integer | not null, default 0 |
+| downvotes | integer | not null, default 0 |
+
+
