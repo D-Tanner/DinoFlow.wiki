@@ -19,7 +19,7 @@
 ***Bonus Features***
 
 * Bonus: Question Categories
-* Bonus: Polymorphic Up/Down Votes: Questions, Answers, Comments
+* Bonus: Delete or edit questions and answers
 * Bonus: Code Snippets in Answers
 
 
