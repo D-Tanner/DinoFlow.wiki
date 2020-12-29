@@ -20,7 +20,7 @@ This repo is in dedication to Stack Overflow. We have so much appreciation for t
 
 ***
 
-## Postgres SQL <a name="Database"></a> <img src="https://wiki.postgresql.org/images/thumb/7/71/PostgreSQL_logo.1color_blue.300x300.png/120px-PostgreSQL_logo.1color_blue.300x300.png " alt="drawing" width="200" height="50"/>
+## Postgres SQL <a name="Database"></a> <img src="https://wiki.postgresql.org/images/thumb/7/71/PostgreSQL_logo.1color_blue.300x300.png/120px-PostgreSQL_logo.1color_blue.300x300.png " alt="drawing" width="50" height="50"/>
 The first paragraph text
 
 ***
