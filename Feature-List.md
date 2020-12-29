@@ -1,5 +1,6 @@
 ***Basic Requirement***
 * Users can sign up, sign in, log out
+* Users cannot use certain features without logging in 
 
 ***
 
