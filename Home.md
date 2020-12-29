@@ -38,5 +38,5 @@ AJAX nonsense.
 
 ***
 
-## CSS <a name="css"></a> <img src="https://freeiconshop.com/wp-content/uploads/edd/css-outline.png" alt="css" width="40" height="70">
+## CSS <a name="css"></a> <img src="https://www.classicinformatics.co.uk/wp-content/uploads/2013/04/html5.jpg" alt="css" width="70" height="50">
 Paragraph about CSS
