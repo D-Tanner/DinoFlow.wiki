@@ -1,3 +1,6 @@
+***Hosted on Heroku***
+* Project is hosted on a live link
+
 ***Basic Requirement***
 * Users can sign up, sign in, log out
 * Users cannot use certain features without logging in 
