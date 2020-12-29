@@ -8,18 +8,25 @@ Welcome to the DinoFlow wiki!
 3. [Express](#Express)
 4. [AJAX](#AJAX)
 5. [Styling with CSS](#css)
+## Intro <a name="Dependencies"></a>
+## Intro <a name="Dependencies"></a>
+### This repo is in dedication to Stack Overflow. 
 
-## This is the introduction <a name="Dependencies"></a>
-Some introduction text, formatted in heading 2 style
+***
 
 ## Some paragraph <a name="Database"></a>
 The first paragraph text
 
+***
+
 ### Sub paragraph <a name="Express"></a>
 This is a sub paragraph, formatted in heading 3 style
+***
 
 ## Another paragraph <a name="AJAX"></a>
 The second paragraph text
+
+***
 
 ## Another paragraph <a name="css"></a>
 The second paragraph text
