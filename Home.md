@@ -3,14 +3,20 @@ Welcome to the DinoFlow wiki!
 ## [Features List](https://github.com/D-Tanner/DinoFlow/wiki/Feature-List)
 
 # Table of Contents
+1. [Intro](#intro)
 1. [Dependencies](#Dependencies)
 2. [Setting Up the Database!](#Database)
 3. [Express](#Express)
 4. [AJAX](#AJAX)
 5. [Styling with CSS](#css)
-## Intro <a name="Dependencies"></a>
-## Intro <a name="Dependencies"></a>
-### This repo is in dedication to Stack Overflow. 
+
+## Intro <a name="intro"></a>
+### Clone foundation
+This repo is in dedication to Stack Overflow. We have so much appreciation for the website the caters to most troubles of developers. That we made a clone called DinoFlow. The basis for this project is to keep the style of Stack Overflow but substitute its overhead with a more interesting theme. We will be using a partial PERN stack, substituting the React for AJAX and CSS styling.
+
+***
+
+## Dependencies <a name="Dependencies"></a>
 
 ***
 
