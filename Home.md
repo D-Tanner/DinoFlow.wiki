@@ -14,29 +14,29 @@ Welcome to the DinoFlow wiki!
 ### Clone foundation
 This repo is in dedication to Stack Overflow. We have so much appreciation for the website the caters to most troubles of developers. That we made a clone called DinoFlow. The basis for this project is to keep the style of Stack Overflow but substitute its overhead with a more interesting theme. We will be using a partial PERN stack, substituting the React for AJAX and CSS styling.
 
-***
+
 
 ## Dependencies <a name="Dependencies"></a>
 
-***
 
-## Postgres SQL <a name="Database"></a> <img src="https://www.quest.com/community/cfs-filesystemfile/__key/communityserver-components-secureimagefileviewer/communityserver-blogs-components-weblogfiles-00-00-00-00-39/Slide2.JPG_2D00_1100x500x2.jpg?_=637219525519183603" alt="postgres" width="70" height="40"/>
+
+### Postgres SQL <a name="Database"></a> <img src="https://www.quest.com/community/cfs-filesystemfile/__key/communityserver-components-secureimagefileviewer/communityserver-blogs-components-weblogfiles-00-00-00-00-39/Slide2.JPG_2D00_1100x500x2.jpg?_=637219525519183603" alt="postgres" width="70" height="40"/>
 The first paragraph text
 
-***
+
 
 ### Express.JS <a name="Express"></a> <a name="AJAX"></a> <img src="https://www.brainvire.com/wp/wp-content/uploads/2016/05/express-js-an-ideal-node-js-framework-to-develop-enterprise-web-applications.jpg" alt="express" width="70" height="40">
 
 Something about Express installations and methods and executions.
 
-***
 
-## Asynchronous JavaScript And XML <a name="AJAX"></a> <img src="https://www.experfy.com/blog/wp-content/uploads/2020/07/images.jpeg" alt="ajax" width="70" height="40">
+
+### Asynchronous JavaScript And XML <a name="AJAX"></a> <img src="https://www.experfy.com/blog/wp-content/uploads/2020/07/images.jpeg" alt="ajax" width="70" height="40">
 
 AJAX nonsense.
 
 
-***
 
-## CSS <a name="css"></a> <img src="https://www.classicinformatics.co.uk/wp-content/uploads/2013/04/html5.jpg" alt="css" width="70" height="50">
+
+### CSS <a name="css"></a> <img src="https://www.classicinformatics.co.uk/wp-content/uploads/2013/04/html5.jpg" alt="css" width="70" height="50">
 Paragraph about CSS
