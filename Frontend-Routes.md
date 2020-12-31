@@ -24,24 +24,20 @@ Navigation bar, list of questions, question creation form
 
 ### API Routes Used
 
--   [`GET /api/questions`](./API-Documentation#retrieve-all-chirps)
--   [`POST /api/questions`](./API-Documentation#create-a-chirp)
+-   [`GET /api/questions`](./API-Documentation#retrieve-all-questions)
+-   [`POST /api/questions`](./API-Documentation#create-a-questions)
 -   [`POST /api/questions/:id/answers`](./API-Documentation#add-an-answer)
--   [`DELETE /api/chirps/:id/answers`](./API-Documentation#delete-an-answer)
--   [`PUT /api/chirps/:id`](./API-Documentation#edit-a-chirp)
--   [`DELETE /api/chirps/:id`](./API-Documentation#delete-a-chirp)
+-   [`DELETE /api/questions/:id/answers`](./API-Documentation#delete-an-answer)
 
-## `/chirps/:id`
+## `/question/:id`
 
 Authentication required to access
 
-Navigation bar, details for specified chirp, chirp edit form, chirp
-delete button, chirp like/unlike button
+Navigation bar, details for specified question, question edit form, question
+delete button
 
 ### API Routes Used
 
--   [`GET /api/chirps`](./API-Documentation#retrieve-a-single-chirp)
--   [`POST /api/chirps/:id/likes`](./API-Documentation#like-a-chirp)
--   [`DELETE /api/chirps/:id/likes`](./API-Documentation#unlike-a-chirp)
--   [`PUT /api/chirps/:id`](./API-Documentation#edit-a-chirp)
--   [`DELETE /api/chirps/:id`](./API-Documentation#delete-a-chirp)
+-   [`GET /api/questions`](./API-Documentation#retrieve-a-single-question)
+-   [`POST /api/questions/:id/answers`](./API-Documentation#answer-a-question)
+-   [`DELETE /api/questions/:id/answers`](./API-Documentation#delete-an-answer)
