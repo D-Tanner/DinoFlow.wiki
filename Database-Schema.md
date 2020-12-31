@@ -30,7 +30,6 @@
 | content | text | not null, text |
 | questionId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
-| continent_name | string | not null |
 
 - questionId references Questions table
 - userId references Users table
