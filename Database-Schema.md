@@ -5,7 +5,6 @@
 | username | string | not null, unique |
 | email | string | not null, unique |
 | hashedPassword | string | not null |
-| country_code | integer | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
@@ -19,7 +18,6 @@
 | title | string | not null | 
 | content | text | not null |
 | userId | integer | not null, foreign key |
-| continent_name | string | not null |
 
 - userId references Users table
 - Sequelize belongsTo Users association
