@@ -2,8 +2,8 @@
 | column name | data type | details |
 |-------------|------------|--------|
 | id | integer | not null, primary key |
-| username | string | not null, indexed, unique |
-| email | string | not null, indexed, unique |
+| username | string | not null, unique |
+| email | string | not null, unique |
 | hashedPassword | string | not null |
 | country_code | integer | not null |
 | createdAt | datetime | not null |
@@ -32,7 +32,8 @@
 # Votes
 | column name | data type | details |
 |-------------|------------|--------|
-| userId | integer | foreign key, unique(together but not not individually) |
-| answerId | integer | foreign key, unique(together but not not individually) |
+| userId | integer | foreign key, indexed unique(together but not not individually) |
+| answerId | integer | foreign key, indexed unique(together but not not individually) |
 | upvotes | integer | not null, default 0 |
 | downvotes | integer | not null, default 0 |
+
