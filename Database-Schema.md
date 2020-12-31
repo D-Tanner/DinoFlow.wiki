@@ -8,6 +8,13 @@
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
+# Votes 
+| column name | data type | details |
+|-------------|------------|--------|
+| userId | integer | not null, foreginKey, unique(together but not not individually) |
+| questionId | integer | not null, foreignKey, unique(together but not not individually) |
+
+
 # Questions
 |column name | data type | details|
 |-------------|-----------|-------|
