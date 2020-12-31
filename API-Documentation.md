@@ -1,3 +1,15 @@
+### A resource for URLS, JSON requests and response bodies, and HTTP Response codes/verbs.
+
+# Rest Api Format
+
+| Model/Table       | APIS Constraint |
+| :---------------- | :-------------- |
+| `An Endpoint URL` | `Client-Server` |
+| `HTTP method`     | `Stateless`     |
+| `HTTP headers`    | `Cachable`      |
+| `Body Data`       | `Layered`       |
+
+
 curl https://api.DinoFlow.com/users \
 -X POST \
 -H "Authorization: PSQL connection key" \
