@@ -32,8 +32,8 @@
 # Votes
 | column name | data type | details |
 |-------------|------------|--------|
-| userId | integer | foreign key, indexed unique(together but not not individually) |
-| answerId | integer | foreign key, indexed unique(together but not not individually) |
+| userId | integer | foreign key, indexed unique(together but not individually) |
+| answerId | integer | foreign key, indexed unique(together but not individually) |
 | upvotes | integer | not null, default 0 |
 | downvotes | integer | not null, default 0 |
 
