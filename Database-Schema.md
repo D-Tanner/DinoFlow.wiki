@@ -14,8 +14,8 @@
 |column name | data type | details|
 |-------------|-----------|-------|
 | id | integer | not null, primary key | 
-| title | string | not null, string(255) | 
-| content | text | not null, text(5000) |
+| title | string | not null | 
+| content | text | not null |
 | userId | integer | not null, foreign key |
 | continent_name | string | not null |
 
@@ -24,7 +24,7 @@
 |column name | data type | details|
 |-------------|-----------|-------|
 | id | integer | not null, primary key | 
-| content | text | not null, text(20000) |
+| content | text | not null, text |
 | questionId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
 | continent_name | string | not null |
