@@ -20,15 +20,14 @@ Sign Up page
 
 Authentication required to access
 
-Navigation bar, list of chirps, chirp creation form, chirp edit form, chirp
-delete button, chirp like/unlike button
+Navigation bar, list of questions, question creation form
 
 ### API Routes Used
 
--   [`GET /api/chirps`](./API-Documentation#retrieve-all-chirps)
--   [`POST /api/chirps`](./API-Documentation#create-a-chirp)
--   [`POST /api/chirps/:id/likes`](./API-Documentation#like-a-chirp)
--   [`DELETE /api/chirps/:id/likes`](./API-Documentation#unlike-a-chirp)
+-   [`GET /api/questions`](./API-Documentation#retrieve-all-chirps)
+-   [`POST /api/questions`](./API-Documentation#create-a-chirp)
+-   [`POST /api/questions/:id/answers`](./API-Documentation#add-an-answer)
+-   [`DELETE /api/chirps/:id/answers`](./API-Documentation#delete-an-answer)
 -   [`PUT /api/chirps/:id`](./API-Documentation#edit-a-chirp)
 -   [`DELETE /api/chirps/:id`](./API-Documentation#delete-a-chirp)
 
