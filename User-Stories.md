@@ -51,10 +51,6 @@
 ### Questions
 ### Acceptance Criteria
 
-# Upvote/downvote a question 
-### Questions
-### Acceptance Criteria
-
 # Search for questions
 ### Questions
 ### Acceptance Criteria
