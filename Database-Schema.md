@@ -5,6 +5,7 @@
 | username | string | not null, indexed, unique |
 | email | string | not null, indexed, unique |
 | hashedPassword | string | not null |
+| country_code | integer | not null |
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
@@ -15,7 +16,8 @@
 | id | integer | not null, primary key | 
 | title | string | not null, string(255) | 
 | content | text | not null, text(5000) |
-| userId | integer | not null, foreign key | 
+| userId | integer | not null, foreign key |
+| continent_name | string | not null |
 
 
 # Answers
@@ -25,16 +27,9 @@
 | content | text | not null, text(20000) |
 | questionId | integer | not null, foreign key |
 | userId | integer | not null, foreign key |
+| continent_name | string | not null |
 
-# Votes for Questions
-| column name | data type | details |
-|-------------|------------|--------|
-| userId | integer | not null, foregin key, unique(together but not not individually) |
-| answerId | integer | not null, foreign key, unique(together but not not individually) |
-| upvotes | integer | not null, default 0 |
-| downvotes | integer | not null, default 0 |
-
-# Votes for Answers
+# Votes
 | column name | data type | details |
 |-------------|------------|--------|
 | userId | integer | not null, foregin key, unique(together but not not individually) |
