@@ -1,5 +1,3 @@
-## API ROUTES
-
 curl https://api.DinoFlow.com/users \
 -X POST \
 -H "Authorization: PSQL connection key" \
