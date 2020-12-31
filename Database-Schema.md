@@ -32,7 +32,7 @@
 # Votes
 | column name | data type | details |
 |-------------|------------|--------|
-| userId | integer | not null, foregin key, unique(together but not not individually) |
-| answerId | integer | not null, foreign key, unique(together but not not individually) |
+| userId | integer | foreign key, unique(together but not not individually) |
+| answerId | integer | foreign key, unique(together but not not individually) |
 | upvotes | integer | not null, default 0 |
 | downvotes | integer | not null, default 0 |
