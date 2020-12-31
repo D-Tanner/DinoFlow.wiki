@@ -9,6 +9,8 @@
 | createdAt | datetime | not null |
 | updated | datetime | not null|
 
+- Sequelize hasMany Questions association
+- Sequelize hasMany Answers association
 
 # Questions
 |column name | data type | details|
@@ -19,6 +21,8 @@
 | userId | integer | not null, foreign key |
 | continent_name | string | not null |
 
+- Sequelize belongsTo Users association
+- Sequelize hasMany Answers association
 
 # Answers
 |column name | data type | details|
@@ -29,6 +33,9 @@
 | userId | integer | not null, foreign key |
 | continent_name | string | not null |
 
+- Sequelize belongsTo Questions association
+- Sequelize belongsTo Users association
+
 # Votes
 | column name | data type | details |
 |-------------|------------|--------|
@@ -36,4 +43,10 @@
 | answerId | integer | foreign key, indexed unique(together but not individually) |
 | upvotes | integer | not null, default 0 |
 | downvotes | integer | not null, default 0 |
+
+- Sequelize belongsTo Answers association
+- Sequelize belongsTo Users association
+
+> unique index on `[userId, answerId]` will only not allow an upvote/downvote by
+the same user more than once.
 
