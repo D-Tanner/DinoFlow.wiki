@@ -21,6 +21,7 @@
 | userId | integer | not null, foreign key |
 | continent_name | string | not null |
 
+- userId references Users table
 - Sequelize belongsTo Users association
 - Sequelize hasMany Answers association
 
@@ -33,6 +34,8 @@
 | userId | integer | not null, foreign key |
 | continent_name | string | not null |
 
+- questionId references Questions table
+- userId references Users table
 - Sequelize belongsTo Questions association
 - Sequelize belongsTo Users association
 
@@ -44,6 +47,8 @@
 | upvotes | integer | not null, default 0 |
 | downvotes | integer | not null, default 0 |
 
+- userId references Users table
+- answerId references Answers table
 - Sequelize belongsTo Answers association
 - Sequelize belongsTo Users association
 
