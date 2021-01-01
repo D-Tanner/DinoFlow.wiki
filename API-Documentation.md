@@ -22,6 +22,7 @@ curl https://api.DinoFlow.com/users \
 -   [Retrieve Single User](#retrieve-single-user) - `GET /api/users/:id`
 
 `https://linuxize.com/post/curl-rest-api/#http-post`
+`https://developer.okta.com/blog/2019/03/27/build-rest-api-with-node-and-postgres`
 
 # HTTP GET
 ### The GET method requests a specific resource from the server.
