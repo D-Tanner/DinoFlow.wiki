@@ -21,18 +21,31 @@ curl https://api.DinoFlow.com/users \
 -   [Log Out](#log-out) - `DELETE /api/session`
 -   [Retrieve Single User](#retrieve-single-user) - `GET /api/users/:id`
 
-#HTTP GET
+`https://linuxize.com/post/curl-rest-api/#http-post`
+
+# HTTP GET
 ### The GET method requests a specific resource from the server.
 | Model             | JSON Request | Queried Results
-| :---------------- | :-------------- | |
-| `Users` | `$ curl https://Heroku.DinoFlow.com/users` | |
-| `Questions`     | `$ curl https://Heroku.DinoFlow.com/questions``     | |
-| `Answers`    | `$ curl https://Heroku.DinoFlow.com/answers`      | |
-| `Votes`       | `$ curl https://Heroku.DinoFlow.com/votes`      | |
+| :---------------- | :-------------- |:--------------  |
+| `Users` | `$ curl https://Heroku.DinoFlow.com/users` |`$ curl https://Heroku.DinoFlow.com/users?userId=1` |
+| `Questions`     | `$ curl https://Heroku.DinoFlow.com/questions``     | `$ curl https://Heroku.DinoFlow.com/questions?userId=1`|
+| `Answers`    | `$ curl https://Heroku.DinoFlow.com/answers`      |`$ curl https://Heroku.DinoFlow.com/answers?userId=1` |
+| `Votes`       | `$ curl https://Heroku.DinoFlow.com/votes`      | `$ curl https://Heroku.DinoFlow.com/votes?userId=1`|
 
+# HTTP POST
+### The POST method is used to create a resource on the server. If the resource exists, it is overridden.
 
+# HTTP PUT
+### The PUT method is used to update or replace a resource on the server. It replaces all data of the specified resource with the request data.
 
+# HTTP PATCH
+### The PUT method is used to make partial updates to the resource on the server.
 
+# HTTP DELETE
+### The DELETE method removes the specified resource from the server.
+
+# Authentication
+### API endpoint requires authentication access key
 
 ### Sign-in Session ID API
 
