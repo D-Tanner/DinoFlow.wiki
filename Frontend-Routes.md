@@ -20,24 +20,14 @@ Sign Up page
 
 Authentication required to access
 
-Navigation bar, list of questions, question creation form
+Navigation bar, list of questions, details for specified question, question creation form, add an answer, upvote an answer, downvote an answer
 
 ### API Routes Used
 
 -   [`GET /api/questions`](./API-Documentation#retrieve-all-questions)
+-   [`GET /api/questions/:id`](./API-Documentation#retrieve-a-single-question)
 -   [`POST /api/questions`](./API-Documentation#create-a-questions)
 -   [`POST /api/questions/:id/answers`](./API-Documentation#add-an-answer)
--   [`DELETE /api/questions/:id/answers`](./API-Documentation#delete-an-answer)
+-   [`POST /api/chirps/:id/upvote`](./API-Documentation#upvote-an-answer)
+-   [`POST /api/chirps/:id/downvote`](./API-Documentation#downvote-an-answer)
 
-## `/question/:id`
-
-Authentication required to access
-
-Navigation bar, details for specified question, question edit form, question
-delete button
-
-### API Routes Used
-
--   [`GET /api/questions`](./API-Documentation#retrieve-a-single-question)
--   [`POST /api/questions/:id/answers`](./API-Documentation#answer-a-question)
--   [`DELETE /api/questions/:id/answers`](./API-Documentation#delete-an-answer)
