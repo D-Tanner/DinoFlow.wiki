@@ -41,14 +41,12 @@
 |-------------|------------|--------|
 | userId | integer | foreign key, indexed unique(together but not individually) |
 | answerId | integer | foreign key, indexed unique(together but not individually) |
-| upvotes | integer | not null, default 0 |
-| downvotes | integer | not null, default 0 |
+| isUpvote | boolean | not null |
 
 - userId references Users table
 - answerId references Answers table
 - Sequelize belongsTo Answers association
 - Sequelize belongsTo Users association
 
-> unique index on `[userId, answerId]` will only not allow an upvote/downvote by
-the same user more than once.
+> unique index on `[userId, answerId]` will allow a user to upvote/downvote on the same answer once.
 
