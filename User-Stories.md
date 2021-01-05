@@ -135,7 +135,7 @@
 -   Where will a logged in user be able to ask a question?
     -   Logged in user will see a button `answer a question` near the question
 -   When asking a question, will the user be on another page?
-    -   User will be redirected to `/answer/question/:id` ---------??????
+    -   User will be redirected to `/ask-question/` 
 -   Are there required fields for a question?
     -   User cannot have empty input for a question
 -   When the user submits a question, where are they redirected?
@@ -146,7 +146,7 @@
 1. Given that I'm a logged in user
     - Then I will be able to see and click on `Ask a Question` button
 2. When I clicked on `Ask a Question`
-    - Then I will be redirected to `/create/question` route
+    - Then I will be redirected to `/ask-question` route
 3. When I submit a question
     - Then I will redirected to `/` route and will be able to see the new question in my feed
 4. When I want to submit a question but my input is empty
@@ -159,7 +159,7 @@
 -   Where will a logged in user be able to answer a question?
     -   User will have access to `answer a question`
 -   Where will the user be directed to when they answer a question?
-    -   User will be directed to `/answer/question/:id` ----------?????
+    -   User will be directed to `/question/:id` 
 -   Will I be able to cancel my answer?
     -   User can cancel their answer
 
