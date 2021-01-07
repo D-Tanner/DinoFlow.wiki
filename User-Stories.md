@@ -228,9 +228,7 @@
 
 1.  When I type into the search navigation bar
     -   Then the questions on my home page will be filtered with the keywords from the search bar
-2.  Given that I am a logged-in user
-    -   Then I will still be able to see `answer this question` button for each question that was searched for.
-3.  Given that I am a guest user
+2.  Given that I am a guest user
     -   Then I will be able to click on each question and be redirected, but cannot answer the questions
-4.  When I delete the keywords in the search bar
+3.  When I delete the keywords in the search bar
     -   Then I will see all of the question available.
