@@ -60,13 +60,13 @@
 
 1. Given that I'm a user who has not signed up yet and
     - When I'm on the /signup route
-    - Then there will be a signup form with an email, username, type of dinosaur, password field, confirm password field and a "Sign Up" button to submit the form
+    - Then there will be a signup form with an email, username, password field, confirm password field and a "Sign Up" button to submit the form
 2. When I try to fill out the form with an email or username that already exists with a valid password and press Enter or press the "Sign Up" button
     - Then at the top of the form, I will see a red message `User with that email or username already exists.`
 3. When I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button
     - Then at the top of the form, I will see a red message `Password must be at least 6 characters long.`
-4. When I try to fill out the form with a valid email, username, type of dinosaur, and password and press Enter or press the "Sign Up" button
-    - Then I will be redirected to the homepage at the /route
+4. When I try to fill out the form with a valid email, username, and password and press Enter or press the "Sign Up" button
+    - Then I will be redirected to the homepage at the `/` route
 5. Given that I am a user that just signed up
     - When I refresh the homepage at the `/` route
     - Then I will still be logged in
@@ -77,7 +77,7 @@
 
 ### Questions
 
--   Will the user be able to see the logout button in the naviation bar?
+-   Will the user be able to see the logout button in the navigation bar?
     -   User will have access to `logout` in the nav bar
 -   Where will the user be redirected once the logout button is pressed?
     -   User will be redirected to `/` page
@@ -231,4 +231,4 @@
 2.  Given that I am a guest user
     -   Then I will be able to click on each question and be redirected, but cannot answer the questions
 3.  When I delete the keywords in the search bar
-    -   Then I will see all of the question available.
+    -   Then I will see all of the questions available.
